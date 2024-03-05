@@ -3,7 +3,7 @@ InvestiGut (Version 1.0.0)
 options:
   -h, --help            show this help message and exit
   -i {INPUT}            input fasta file
-  -o {OUTPUT}           output file
+  -o {OUTPUT}           output folder
   -s                    single mode (default)
   -m                    multi mode
   -d {DMND_TSV_OUTPUT}  optional DIAMOND .tsv output file to skip alignment
