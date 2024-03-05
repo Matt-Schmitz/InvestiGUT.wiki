@@ -1,0 +1,15 @@
+Investigut (Version 1.0.0)
+
+options:
+  -h, --help            show this help message and exit
+  -i {INPUT}            input fasta file
+  -o {OUTPUT}           output file
+  -s                    single mode (default)
+  -m                    multi mode
+  -d {DMND_TSV_OUTPUT}  optional DIAMOND .tsv output file to skip alignment
+  --query-cover {NUM}   DIAMOND query-coverage (default 90.0)
+  --subject-cover {NUM}
+                        DIAMOND subject-coverage (default 90.0)
+  --id {NUM}            DIAMOND %id (default 90)
+  --low                 overrides default DIAMOND query/sujbect coverage and %id giving all a
+                        value of 50
