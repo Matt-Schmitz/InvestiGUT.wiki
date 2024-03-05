@@ -1,4 +1,4 @@
-Investigut (Version 1.0.0)
+InvestiGut (Version 1.0.0)
 
 options:
   -h, --help            show this help message and exit
